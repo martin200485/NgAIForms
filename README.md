@@ -19,6 +19,7 @@ Su objetivo es **mostrar IA embebida en la UX** — no como un chatbot, sino com
 |------|-------------|
 | Frontend | Angular 17 + Signals + Reactive Forms |
 | IA / NLP | Hugging Face API (modelo `google/flan-t5-small`) |
+| IA / NLP | OpenAI API (modelo `gpt-4o-mini`) |
 | Cache | IndexedDB / LocalStorage |
 | UI | Angular Material |
 | Testing | Jest + Angular Testing Library |
